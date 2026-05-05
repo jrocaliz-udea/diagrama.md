@@ -1,0 +1,41 @@
+# Excalidraw Diagram
+
+This file contains an Excalidraw diagram representing various biological pathways related to PSEN1 and their interactions.
+
+## Diagram Structure
+
+### BLOQUE 1 — GENÓMICO / PROTEÓMICO (horizontal layout):
+- PSEN1 E280A Cr.14 · GAA→GCA
+- Transcripción Traducción
+- PS1 nasciente RER → Golgi
+- Autoprocesamiento NTF + CTF
+- Complejo γ-secretasa NCT+APH-1+PEN-2+PS1mut  
+
+### BLOQUE 2A — Vía NO amiloidogénica · pH neutro (horizontal layout):
+- α-secretasa ADAM10 pH neutro
+- sAPPα + C83 Neuroprotectivos
+- γ-secretasa sobre C83 Membrana plasmática · pH neutro
+- P3 + AICD No Aβ · Sin placa ✅
+
+### BLOQUE 2B — Vía AMILOIDOGÉNICA · Endocitosis (horizontal layout):
+- Endosoma · pH 4.5-5.5 Balsas lipídicas Chol + Esfingomielina
+- BACE1 activa por pH ácido
+- C99
+- PS1 Normal → Aβ40 ✅
+- PS1 E280A → Aβ42 Liberación prematura ❌
+
+### BLOQUE 3 — DISFUNCIÓN INTRACELULAR (horizontal layout):
+- C99 acumulado tóxico en endosoma
+- C99 + PS1 E280A Inhiben V-ATPase V0a1
+- Autofagosoma no acidificado
+- Falla fusión con lisosoma
+- Autofagosomas cargados proteinopatía
+- Estrés celular Muerte neuronal
+
+### BLOQUE 4 — BIOMARCADOR (horizontal layout):
+- ↑ Ratio Aβ42/Aβ40 en plasma
+- Detectable antes 18a Pre-PET · Pre-síntomas
+- Marcador preamieloide disfunción PS1
+
+---
+> This diagram structure has been designed for editing and future modifications. It visually represents the relationships and processes for reference in neurobiology research.
